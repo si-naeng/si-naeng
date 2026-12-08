@@ -1,16 +1,18 @@
-# 허신행 · Cloud & AI Infrastructure
+# 허신행 · AI Platform Engineer
 
-Kubernetes 기반 AI·GPU 인프라를 구축하고, 반복되는 운영을 코드로 자동화합니다.
+Kubernetes 기반 AI·GPU 플랫폼을 구축·개발합니다.  
+인프라 자동화와 플랫폼 기능 개발로 안정성과 운영 효율을 높입니다.
 
-메이머스트 · AI S/W Platform  
+메이머스트 · AI S/W Platform
 
 ### Focus
-- **Platform** · Kubernetes 클러스터 및 AI·GPU 인프라 구축
-- **Automation** · Ansible 구성 표준화 · Terraform 기반 vSphere 프로비저닝
-- **Delivery** · GitOps 배포 자동화 · 로그 파이프라인 구축
+- **Platform** · Kubernetes 기반 AI·GPU 플랫폼 구축 · Go·React 기능 개발
+- **Automation** · Ansible 설치 자동화 · Terraform 기반 vSphere 프로비저닝
+- **Reliability** · 폐쇄망 배포 · 보안 강화 · 장애 원인 분석
 
-`Kubernetes` `Linux` `Docker` `Ansible` `Terraform` `AWS` `Argo CD` `Python` `Go`
+`Kubernetes` `Linux` `Docker` `Ansible` `Terraform` `Go` `React` `Python`
 
 ### Certifications
-**🚀 Kubestronaut** · CKA · CKAD · CKS · KCNA · KCSA  
+**Kubestronaut** · CKA · CKAD · CKS · KCNA · KCSA  
 AWS Solutions Architect – Associate · NVIDIA NCA AI Infrastructure & Operations
+
