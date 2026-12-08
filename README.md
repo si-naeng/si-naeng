@@ -6,11 +6,11 @@ Kubernetes 기반 AI·GPU 플랫폼을 구축·개발합니다.
 메이머스트 · AI S/W Platform
 
 ### Focus
-- **Platform** · Kubernetes 기반 AI·GPU 플랫폼 구축 · Go·React 기능 개발
+- **Platform** · Kubernetes 기반 AI·GPU 플랫폼 구축 · Go 기능 개발
 - **Automation** · Ansible 설치 자동화 · Terraform 기반 vSphere 프로비저닝
 - **Reliability** · 폐쇄망 배포 · 보안 강화 · 장애 원인 분석
 
-`Kubernetes` `Linux` `Docker` `Ansible` `Terraform` `Go` `React` `Python`
+`Kubernetes` `Linux` `Docker` `Ansible` `Terraform` `Go` `Python`
 
 ### Certifications
 **Kubestronaut** · CKA · CKAD · CKS · KCNA · KCSA  
